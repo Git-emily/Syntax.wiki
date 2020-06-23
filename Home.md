@@ -1,1 +1,1 @@
-Welcome to the Pandas wiki!
+Welcome to the Syntax wiki!
