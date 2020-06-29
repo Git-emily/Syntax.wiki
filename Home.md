@@ -1,3 +1,9 @@
 # Welcome to the Syntax wiki!
-Those docs are the Python Syntax and the functions
-* 
+
+
+Python：
+Project：包含多个Package
+Package：包含多个Module
+Module：包含多个Class
+Class：包含多个def
+
